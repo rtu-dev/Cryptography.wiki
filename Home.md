@@ -1,0 +1,3 @@
+Welcome to the Cryptography wiki!
+* how to get started
+  first bla bla bla...
